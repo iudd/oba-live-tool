@@ -55,6 +55,11 @@ export default function Sidebar() {
       platform: ['douyin', 'buyin'],
     },
     {
+      id: '/interaction',
+      name: '互动',
+      icon: <CarbonChat className="w-5 h-5" />,
+    },
+    {
       id: '/ai-chat',
       name: 'AI 助手',
       icon: <CarbonIbmWatsonTextToSpeech className="w-5 h-5" />,

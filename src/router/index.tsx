@@ -4,6 +4,7 @@ import AutoMessage from '@/pages/AutoMessage'
 import AutoPopUp from '@/pages/AutoPopUp'
 import AutoReply from '@/pages/AutoReply'
 import AutoReplySettings from '@/pages/AutoReply/AutoReplySettings'
+import Interaction from '@/pages/Interaction'
 import LiveControl from '@/pages/LiveControl'
 import Settings from '@/pages/SettingsPage'
 import App from '../App'
@@ -32,6 +33,10 @@ export const router = createHashRouter([
       {
         path: '/ai-chat',
         element: <AIChat />,
+      },
+      {
+        path: '/interaction',
+        element: <Interaction />,
       },
       {
         path: 'auto-reply',

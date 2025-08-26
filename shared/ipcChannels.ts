@@ -37,6 +37,16 @@ export const IPC_CHANNELS = {
       replyGenerated: 'tasks:autoReply:replyGenerated',
       sendReply: 'tasks:autoReply:sendReply',
     },
+    feedFish: {
+      manual: 'tasks:feedFish:manual',
+      auto: 'tasks:feedFish:auto',
+      updateConfig: 'tasks:feedFish:updateConfig',
+    },
+    interaction: {
+      start: 'tasks:interaction:start',
+      stop: 'tasks:interaction:stop',
+      sendMessage: 'tasks:interaction:sendMessage',
+    },
   },
   config: {
     save: 'config:save',

@@ -8,6 +8,8 @@ import type {
 import type { providers } from 'shared/providers'
 
 import type { AutoReplyConfig } from '#/tasks/autoReply/index'
+import type { FeedFishConfig } from '#/tasks/feedFish'
+import type { InteractionConfig } from '#/tasks/interaction'
 import { IPC_CHANNELS } from './ipcChannels'
 
 export interface IpcChannels {
@@ -55,6 +57,16 @@ export interface IpcChannels {
     comment: DouyinLiveMessage
     accountId: string
   }) => void
+
+  // FeedFish
+  [IPC_CHANNELS.tasks.feedFish.manual]: () => Promise<boolean>
+  [IPC_CHANNELS.tasks.feedFish.auto]: (config: FeedFishConfig) => Promise<boolean>
+  [IPC_CHANNELS.tasks.feedFish.updateConfig]: (config: FeedFishConfig) => Promise<boolean>
+
+  // Interaction
+  [IPC_CHANNELS.tasks.interaction.start]: (config: InteractionConfig) => boolean
+  [IPC_CHANNELS.tasks.interaction.stop]: () => boolean
+  [IPC_CHANNELS.tasks.interaction.sendMessage]: (message: string) => boolean
 
   // AIChat
   [IPC_CHANNELS.tasks.aiChat.normalChat]: (params: {
