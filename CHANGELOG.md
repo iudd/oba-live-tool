@@ -1,6 +1,16 @@
 # Changelog
 
 
+## v1.5.2
+
+[compare changes](https://github.com/qiutongxue/oba-live-tool/compare/v1.5.11...v1.5.2)
+
+### 🚀 Features
+
+- **视频号互动:** 添加视频号互动功能，支持自动回复和喂鱼功能
+- **视频号互动:** 在弹幕信息中显示在线人数
+- **视频号互动:** 支持关键词自动回复规则配置
+
 ## v1.5.11
 
 [compare changes](https://github.com/qiutongxue/oba-live-tool/compare/v1.5.10...v1.5.11)
@@ -107,4 +117,3 @@
 
 - 修复部分错误无法被正确捕捉的问题 ([c08c1e0](https://github.com/qiutongxue/oba-live-tool/commit/c08c1e0))
 - **自动发言:** 降低随机空格中空格出现的概率，随机发送时不和上一条重复, fix #120 ([#120](https://github.com/qiutongxue/oba-live-tool/issues/120))
-

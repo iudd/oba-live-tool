@@ -5,6 +5,7 @@ import AutoPopUp from '@/pages/AutoPopUp'
 import AutoReply from '@/pages/AutoReply'
 import AutoReplySettings from '@/pages/AutoReply/AutoReplySettings'
 import Interaction from '@/pages/Interaction'
+import InteractionSettings from '@/pages/Interaction/settings'
 import LiveControl from '@/pages/LiveControl'
 import Settings from '@/pages/SettingsPage'
 import App from '../App'
@@ -37,6 +38,10 @@ export const router = createHashRouter([
       {
         path: '/interaction',
         element: <Interaction />,
+      },
+      {
+        path: '/interaction/settings',
+        element: <InteractionSettings />,
       },
       {
         path: 'auto-reply',
